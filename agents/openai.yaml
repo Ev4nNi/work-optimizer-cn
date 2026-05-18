@@ -1,0 +1,4 @@
+interface:
+  display_name: "工作流优化器"
+  short_description: "收集工作流、生成流程图、多轮确认后输出可执行的优化方案"
+  default_prompt: "使用 $workflow-optimizer-cn 收集当前工作流、生成流程图并确认，再输出优化后的流程图和方案。"
